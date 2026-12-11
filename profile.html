@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - SocialConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SocialConnect</h1>
+        <p>My Profile</p>
+    </header>
+
+    <main>
+        <section class="profile-card">
+            <h2>My Profile</h2>
+            <p><strong>Username:</strong> <span id="username">Loading...</span></p>
+            <p><strong>Email:</strong> <span id="email">Loading...</span></p>
+            <a href="index.html">Back to Home</a>
+        </section>
+    </main>
+<script>
+    const user = JSON.parse(localStorage.getItem("loggedInUser"));
+
+    if (user) {
+        document.getElementById("username").textContent = user.username;
+        document.getElementById("email").textContent = user.email;
+    } else {
+        window.location.href = "login.html";
+    }
+</script>
+</body>
+</html>

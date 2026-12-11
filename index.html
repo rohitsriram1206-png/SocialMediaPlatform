@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <h1>Social<span>Connect</span></h1>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search SocialConnect...">
+        </div>
+
+        <a href="profile.html" class="profile-link">My Profile ↗</a>
+    </header>
+
+    <div class="dashboard">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+            <div class="welcome-card">
+                <div class="avatar">👋</div>
+                <h2>Welcome!</h2>
+                <p>Connect with your world.</p>
+            </div>
+
+            <nav class="menu">
+                <a href="index.html" class="active">🏠 Home</a>
+                <a href="profile.html">👤 My Profile</a>
+                <a href="#create">✏️ Create Post</a>
+                <a href="#feed">🌍 Explore Feed</a>
+            </nav>
+
+            <div class="sidebar-note">
+                <h3>✨ Stay Connected</h3>
+                <p>Share your moments and discover something new every day.</p>
+            </div>
+        </aside>
+
+        <!-- MAIN FEED -->
+        <main class="main-content">
+
+            <section class="hero-banner">
+                <div>
+                    <p class="hero-tag">YOUR SOCIAL SPACE</p>
+                    <h2>Every moment<br>has a story.</h2>
+                    <p>Share yours with the world.</p>
+                </div>
+                <div class="hero-art">🌅 🌈</div>
+            </section>
+
+            <section class="create-post" id="create">
+                <h2>💬 What's on your mind?</h2>
+
+                <textarea
+                    id="postContent"
+                    placeholder="Share something amazing..."
+                ></textarea>
+
+                <div class="post-actions">
+                    <span>✨ Share your thoughts</span>
+                    <button onclick="createPost()">Publish Post ↗</button>
+                </div>
+            </section>
+
+            <section class="feed" id="feed">
+                <div class="feed-heading">
+                    <h2>News Feed</h2>
+                    <span>✦ Latest updates</span>
+                </div>
+
+                <div id="posts">
+                    <p id="emptyMessage">
+                        No posts yet. Be the first to share!
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="right-sidebar">
+
+            <div class="profile-widget">
+                <div class="profile-cover"></div>
+                <div class="profile-avatar">👤</div>
+
+                <h2 id="profileUsername">Loading...</h2>
+<p id="profileEmail">Welcome to SocialConnect!</p>
+
+                <a href="profile.html">View My Profile →</a>
+            </div>
+
+            <div class="discover-widget">
+                <h2>🌟 Discover</h2>
+                <div class="discover-item">
+                    <span>🎨</span>
+                    <div>
+                        <h3>Creativity</h3>
+                        <p>Share your ideas</p>
+                    </div>
+                </div>
+
+                <div class="discover-item">
+                    <span>🌍</span>
+                    <div>
+                        <h3>Community</h3>
+                        <p>Connect with people</p>
+                    </div>
+                </div>
+
+                <div class="discover-item">
+                    <span>🚀</span>
+                    <div>
+                        <h3>Explore</h3>
+                        <p>Discover new things</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-widget">
+                <span>💜</span>
+                <p>"Great things happen when we connect."</p>
+                <small>— SocialConnect</small>
+            </div>
+
+        </aside>
+
+    </div>
+
+    <footer>
+        Made with 💜 | SocialConnect © 2026
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
