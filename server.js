@@ -9,7 +9,7 @@ const User = require("./models/user");
 const Post = require("./models/post");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT||3000;
 
 // ===============================
 // MIDDLEWARE
@@ -17,7 +17,7 @@ const PORT = 3000;
 
 app.use(cors());
 app.use(express.json());
-app.use(express.static("public"));
+app.use(express.static(__dirname));
 
 
 // ===============================
